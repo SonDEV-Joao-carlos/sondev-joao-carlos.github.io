@@ -97,6 +97,15 @@
     </div>
   </div>
 </section>
-<section class="contact" id="contato"><div><div class="kicker">05 / Contato</div><h2>Vamos conversar?</h2><p>jc435146@gmail.com</p></div><div class="actions"><a class="btn primary" href="mailto:jc435146@gmail.com">Enviar e-mail ↗</a><a class="btn" href="https://github.com/SonDEV-Joao-Carlos" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div></section></main><footer><div class="wrap foot"><span>© 2026 João Carlos · Portfólio profissional</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+<section class="contact" id="contato" aria-labelledby="contato-titulo">
+  <div>
+    <div class="kicker">05 / Contato</div>
+    <h2 id="contato-titulo">Vamos conversar?</h2>
+    <p>Conheça meus projetos e contribuições no GitHub.</p>
+  </div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/SonDEV-Joao-carlos">Visitar meu perfil no GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</section></main><footer><div class="wrap foot"><span>© 2026 João Carlos · Portfólio profissional</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
 <script>
 const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Abrir menu');menu.textContent='☰'}menu.addEventListener('click',()=>{if(nav.classList.contains('open'))return closeMenu();nav.classList.add('open');menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Fechar menu');menu.textContent='×'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});window.matchMedia('(min-width:651px)').addEventListener('change',e=>{if(e.matches)closeMenu()});</script></body></html>

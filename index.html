@@ -38,10 +38,38 @@
       <div class="kicker">04 / Prática</div>
       <h2 id="projetos-titulo">Projetos</h2>
     </div>
-    <p>Automação, gestão de estoque e aplicações web. Explore as telas e as decisões técnicas de cada projeto.</p>
+    <p>Automação, vendas no Discord, gestão de estoque e aplicações web. Explore as telas e as decisões técnicas de cada projeto.</p>
   </div>
 
   <div class="project-list">
+    <article class="card project" id="sondev-commerce">
+      <div>
+        <span class="tag">EM FASE BETA</span>
+        <h3>SonDev Commerce</h3>
+        <p>Plataforma para vender dentro do Discord, contratada por assinatura. Cada lojista monta a loja no próprio servidor: catálogo, carrinho, PIX pelo Mercado Pago com confirmação consultada no banco, entrega automática e estoque que não vende o mesmo item duas vezes.</p>
+        <ul>
+          <li>Vários lojistas no mesmo banco, com isolamento por loja feito no PostgreSQL (RLS).</li>
+          <li>Licenças com validade, ativação por chave e limite de servidores por plano.</li>
+          <li>Reaproveita servidores que já têm canais e outros bots, sem apagar nada.</li>
+          <li>Servidor oficial montado por manifesto, com termos na entrada, atendimentos em tópicos privados e bloqueio de links pelo AutoMod.</li>
+          <li>166 testes automatizados, incluindo pagamentos duplicados, chaves falsas e acesso entre lojas.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">TypeScript</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">discord.js</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Fastify</span>
+          <span class="chip">Mercado Pago</span>
+          <span class="chip">Vitest</span>
+        </div>
+      </div>
+      <figure class="project-preview">
+        <img src="imagens/sondev-commerce.png" width="1200" height="400" loading="lazy" decoding="async" alt="Banner da SonDev Commerce: tudo o que sua loja precisa, num bot só. Catálogo, estoque, PIX, entrega, cupons, tickets e relatórios.">
+        <figcaption>Identidade visual usada nos painéis do bot. O código é privado.</figcaption>
+      </figure>
+    </article>
+
     <article class="card project" id="jc-auto">
       <div>
         <span class="tag">DEMONSTRAÇÃO COM DADOS FICTÍCIOS</span>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atendimento automático no WhatsApp para salões e barbearias | SonDev</title>
+<meta name="description" content="Preços, horários e pedidos de agendamento respondidos na hora no WhatsApp do seu salão ou barbearia.">
+<style>
+  :root{--bg:#f6f4ef;--ink:#17211c;--mut:#4d5a53;--card:#fff;--line:#ddd8cc;--go:#0b6b4f;--gotx:#fff;--me:#d9f2e0}
+  @media (prefers-color-scheme:dark){:root{--bg:#101512;--ink:#eef2ef;--mut:#a9b5ae;--card:#19211d;--line:#2b362f;--go:#35c48f;--gotx:#06231a;--me:#123d2e}}
+  *{box-sizing:border-box}
+  body{margin:0;font:1.0625rem/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  main{max-width:60rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+  .brand{font-weight:700;color:var(--go)}
+  h1{font:700 clamp(2rem,6vw,3.4rem)/1.08 Georgia,serif;margin:.6rem 0 1rem;text-wrap:balance}
+  h2{font:700 1.6rem/1.2 Georgia,serif;margin:3.5rem 0 1rem}
+  p{color:var(--mut);max-width:38rem}
+  .hero{display:grid;gap:2rem;align-items:center}
+  @media (min-width:50rem){.hero{grid-template-columns:1.2fr 1fr}}
+  .btn{display:inline-block;background:var(--go);color:var(--gotx);padding:.85rem 1.4rem;border-radius:.6rem;font-weight:700;text-decoration:none}
+  .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .chat{background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1rem;display:grid;gap:.6rem}
+  .chat div{padding:.6rem .85rem;border-radius:.8rem;border:1px solid var(--line);max-width:88%}
+  .chat .me{justify-self:end;background:var(--me);border-color:transparent}
+  .chat small{color:var(--mut)}
+  ul.grid{list-style:none;padding:0;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  ul.grid li{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.1rem}
+  ul.grid span{display:block;color:var(--mut);font-size:.95rem}
+  footer{margin-top:4rem;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.9rem;color:var(--mut)}
+  a{color:var(--go)}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <div>
+      <div class="brand">SonDev</div>
+      <h1>Seu WhatsApp responde enquanto você corta.</h1>
+      <p>Atendimento automático para salões e barbearias: preços, horários e pedidos de agendamento respondidos na hora, inclusive fora do expediente.</p>
+      <p><a class="btn" href="https://wa.me/5565992047256?text=oi">Testar no WhatsApp</a></p>
+    </div>
+    <div class="chat" aria-label="Exemplo de conversa">
+      <small>Exemplo de conversa</small>
+      <div class="me">Oi, quero agendar</div>
+      <div>Qual serviço você quer agendar?</div>
+      <div class="me">Corte e barba</div>
+      <div>Para qual dia e horário?</div>
+      <div class="me">Sexta às 15h</div>
+      <div>E qual é o seu nome?</div>
+      <div class="me">Rafael</div>
+      <div>Anotado, Rafael! Vamos confirmar se o horário está livre.</div>
+    </div>
+  </div>
+
+  <h2>O que ele faz</h2>
+  <ul class="grid">
+    <li><strong>Serviços e preços</strong><span>Sua tabela, sempre à mão do cliente.</span></li>
+    <li><strong>Pedido de agendamento</strong><span>Recolhe serviço, dia, horário e nome para você confirmar.</span></li>
+    <li><strong>Horário e endereço</strong><span>Informa se está aberto naquele momento.</span></li>
+    <li><strong>Dúvidas frequentes</strong><span>Pagamento, atendimento sem hora marcada e o que mais perguntarem.</span></li>
+    <li><strong>Passa para você</strong><span>Quando o cliente pede uma pessoa, o automático para.</span></li>
+  </ul>
+
+  <h2>Como começa</h2>
+  <p>Você envia serviços, preços, horários e as perguntas mais comuns. A SonDev configura e testa com você antes de ligar.</p>
+  <p>O atendimento usa a API oficial do WhatsApp e precisa de um número dedicado, que deixa de funcionar no aplicativo comum. A Meta pode cobrar pelas mensagens conforme o volume.</p>
+  <p><a class="btn" href="https://wa.me/5565992047256?text=oi">Ver a demonstração</a></p>
+
+  <footer>SonDev · <a href="politica-de-privacidade.html">Política de privacidade</a> · A demonstração usa uma barbearia fictícia.</footer>
+</main>
+</body>
+</html>

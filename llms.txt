@@ -1,0 +1,19 @@
+# João Carlos (SonDev)
+
+> Estudante de Engenharia de Software na UniCesumar e de Sistemas para Internet no IFMT, em Sapezal, Mato Grosso, Brasil. Desenvolve automações, sistemas de estoque e aplicações web. Disponível para estágio e posições iniciais.
+
+- Experiência: Auxiliar Administrativo no Grupo Webler (1 ano e 7 meses) e Jovem Aprendiz na Pampa Soluções Agrícolas (1 ano e 4 meses), com controle de estoque, conferência de notas e rotinas administrativas.
+- Tecnologias: JavaScript, TypeScript, React, Node.js, Python, C, PostgreSQL, SQL, Supabase, n8n, Firecrawl, APIs REST, Tailwind CSS, HTML5, CSS3 e Git.
+- Idioma do site: português do Brasil.
+
+## Projetos
+
+- [SonDev Commerce](https://sondev-joao-carlos.github.io/#sondev-commerce): plataforma por assinatura para vender dentro do Discord, com catálogo, carrinho, PIX pelo Mercado Pago, entrega automática e isolamento por loja no PostgreSQL. Em fase beta, com código privado.
+- [JC-AUTO](https://github.com/SonDEV-Joao-carlos/jc-auto-portfolio): painel que reúne busca de vagas e comparação de requisitos com as habilidades de um perfil. Demonstração com dados fictícios.
+- [JC Stock Pro](https://github.com/SonDEV-Joao-carlos/jc-stock-pro-portfolio): gestão de estoque por código de barras, com saldo por endereço, inventário físico e histórico de movimentações. Validado em laboratório.
+- [JC-Prospect AI](https://github.com/SonDEV-Joao-carlos/jc-prospect-ai-portfolio): plataforma SaaS de pesquisa e qualificação de empresas, funil comercial e prévias de sites para propostas. Em homologação interna.
+
+## Páginas
+
+- [Portfólio](https://sondev-joao-carlos.github.io/): formação, experiência, competências e projetos.
+- [GitHub](https://github.com/SonDEV-Joao-carlos): perfil e repositórios públicos.

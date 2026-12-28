@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://connect.facebook.net; connect-src https://hiybejybrbrpfvfderpo.supabase.co https://www.facebook.com https://graph.facebook.com; frame-src https://www.facebook.com https://web.facebook.com https://m.facebook.com; img-src 'self' data: https://www.facebook.com; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>Conectar WhatsApp | SonDev</title>
+<style>
+  :root { color-scheme: dark; --fundo: #02021a; --caixa: #0e1535; --linha: #2a3566; --texto: #f2f5ff; --fraco: #b9c2e4; --marca: #00f0e4; --alerta: #ffcf70; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 28px 16px 56px; }
+  .marca { color: var(--marca); font-weight: 700; margin: 0 0 20px; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 10px; text-wrap: balance; overflow-wrap: anywhere; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  p { margin: 0 0 12px; }
+  .fraco { color: var(--fraco); }
+  ul { padding: 0; margin: 0; list-style: none; }
+  .antes li { border-top: 1px solid var(--linha); }
+  .antes li:last-child { border-bottom: 1px solid var(--linha); }
+  .antes label { display: flex; gap: 14px; padding: 14px 2px; cursor: pointer; }
+  .antes input { flex: none; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--marca); }
+  .antes small { display: block; color: var(--fraco); font-size: .92rem; }
+  button, .botao { display: block; width: 100%; min-height: 54px; margin: 24px 0 8px; padding: 14px 18px; border: 0; border-radius: 12px; background: var(--marca); color: #02021a; font: inherit; font-size: 1.05rem; font-weight: 700; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; }
+  button:disabled { background: var(--linha); color: var(--fraco); cursor: not-allowed; }
+  h1:focus { outline: none; }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--alerta); outline-offset: 3px; }
+  .saber li { padding: 0 0 10px 20px; position: relative; }
+  .saber li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--marca); }
+  a { color: var(--marca); }
+  #aviso { min-height: 1.5em; color: var(--alerta); margin: 8px 0 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="marca">SonDev</p>
+
+  <section id="abrindo" aria-live="polite"><h1>Abrindo o seu convite…</h1></section>
+
+  <section id="pronto" hidden>
+    <h1 tabindex="-1">Conectar o WhatsApp da <span id="loja"></span></h1>
+    <p>Você continua usando o WhatsApp Business no celular, com o mesmo número e as mesmas conversas.</p>
+
+    <h2>Antes de começar</h2>
+    <ul class="antes">
+      <li><label><input type="checkbox"><span>Estou com o celular da loja na mão<small>A Meta pede uma confirmação nele.</small></span></label></li>
+      <li><label><input type="checkbox"><span>O número já usa o WhatsApp Business, atualizado<small>O WhatsApp comum não serve. Número muito novo pode ser recusado pela Meta.</small></span></label></li>
+      <li><label><input type="checkbox"><span>Desliguei a saudação e a mensagem de ausência<small>No WhatsApp Business, em Ferramentas comerciais. Ligadas, elas fazem o bot parar de responder.</small></span></label></li>
+    </ul>
+
+    <h2>O que muda no seu WhatsApp</h2>
+    <ul class="saber">
+      <li>As listas de transmissão param de funcionar. Os grupos continuam só no celular.</li>
+      <li>Mensagens temporárias e de visualização única ficam desligadas nas conversas.</li>
+      <li>WhatsApp Web e outros aparelhos são desconectados. Depois é só conectar de novo. O aplicativo para Windows não funciona com a conexão.</li>
+    </ul>
+
+    <button id="conectar" type="button" disabled>Conectar com o Facebook</button>
+    <p id="aviso" role="status"></p>
+
+    <h2>O que você está autorizando</h2>
+    <ul class="saber">
+      <li>O bot recebe as mensagens novas desse número e responde os clientes.</li>
+      <li>Se a Meta perguntar sobre o histórico de conversas, pode recusar. O bot não usa.</li>
+      <li>A SonDev nunca vê a sua senha do Facebook. O login acontece na janela da Meta.</li>
+      <li>Você pode desligar quando quiser: no WhatsApp Business, abra Configurações, Conta e a opção da plataforma comercial (Business Platform).</li>
+    </ul>
+    <p class="fraco"><a href="politica-de-privacidade.html">Política de privacidade</a></p>
+  </section>
+
+  <section id="fim" hidden>
+    <h1 tabindex="-1">Número conectado</h1>
+    <p id="numero"></p>
+    <p>O bot ainda não está respondendo. A SonDev cadastra os seus serviços e horários e combina com você a hora de ligar.</p>
+    <a class="botao" href="https://wa.me/5565992047256?text=Conectei%20o%20n%C3%BAmero%20da%20loja">Avisar a SonDev</a>
+  </section>
+
+  <section id="parado" hidden>
+    <h1 tabindex="-1" id="motivo"></h1>
+    <p id="saida"></p>
+    <a class="botao" href="https://wa.me/5565992047256?text=Preciso%20de%20ajuda%20para%20conectar%20o%20n%C3%BAmero">Falar com a SonDev</a>
+  </section>
+  <noscript><p>Ative o JavaScript do navegador para conectar.</p></noscript>
+</main>
+<script src="conectar.js"></script>
+</body>
+</html>
